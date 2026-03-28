@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Pour Emma 🌙</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ⭐ CANVAS ÉTOILES -->
+<canvas id="stars"></canvas>
+
+<!-- 🎬 INTRO -->
+<div id="intro">
+  <h1 id="intro-text">Une histoire commance...</h1>
+</div>
+
+<!-- 🌌 GALAXIE -->
+<div id="galaxy" class="hidden">
+
+  <div class="planet" onclick="openPlanet('p1')">🧍‍♂️</div>
+  <div class="planet" onclick="openPlanet('p2')">🫀</div>
+  <div class="planet" onclick="openPlanet('p3')">🌎</div>
+
+</div>
+
+<!-- 📄 PAGES -->
+<div id="p1" class="page hidden">
+  <h2 id="text1"></h2>
+  <button class="back-btn" onclick="goBack()">← Retour</button>
+</div>
+
+<div id="p2" class="page hidden">
+  <h2 id="text2"></h2>
+  <button class="back-btn" onclick="goBack()">← Retour</button>
+</div>
+
+<div id="p3" class="page hidden">
+  <h2 id="text3"></h2>
+  <button class="back-btn" onclick="goBack()">← Retour</button>
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
